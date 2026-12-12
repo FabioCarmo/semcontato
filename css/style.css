@@ -214,11 +214,25 @@ button svg {
   color: #16834b;
 }
 
-footer {
+.page-footer {
+  width: 100%;
   margin-top: 24px;
   color: #89948c;
   font-size: 12px;
   text-align: center;
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+.page-footer .footer-message {
+  margin-bottom: 7px;
+}
+
+.footer-credit {
+  color: #a0aaa3;
+  font-size: 11px;
 }
 
 @media (max-width: 520px) {
